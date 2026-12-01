@@ -1,0 +1,1 @@
+{"name":"dummies-ux-skill","description":"Send AI crash-test dummies through your website: a Claude Code skill that scores a site out of 100.","license":"MIT","type":"module","private":true,"scripts":{"test":"node --test test/*.test.ts"},"dependencies":{"@modelcontextprotocol/sdk":"^1.32.2","playwright":"^1.65.1","zod":"^4.6.7"}}

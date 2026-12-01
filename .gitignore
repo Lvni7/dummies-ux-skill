@@ -1,0 +1,7 @@
+node_modules/
+.dummies/
+.superpowers/
+.claude/settings.local.json
+docs/superpowers/
+docs/trial/
+.DS_Store
